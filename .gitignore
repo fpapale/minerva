@@ -1,0 +1,25 @@
+# Maven build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDEs and Editors
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Frontend Node modules and build outputs
+minerva-frontend/node_modules/
+minerva-frontend/dist/
+minerva-frontend/.angular/
+minerva-frontend/.vscode/

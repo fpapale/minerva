@@ -1,0 +1,200 @@
+<!-- Main Content Canvas -->
+<main class="ml-72 flex flex-col h-[calc(100vh-64px)] overflow-hidden bg-background">
+  <!-- Header Section -->
+  <header class="px-lg py-md border-b border-outline-variant bg-surface flex items-center justify-between shrink-0">
+    <div class="flex items-center gap-md">
+      <h2 class="font-display-lg text-display-lg text-on-surface">PDTA - Ulcera Venosa (Venous Leg Ulcer)</h2>
+      <span class="inline-flex items-center gap-xs px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-caps text-label-caps border border-secondary">
+        <span class="material-symbols-outlined text-[14px]">verified</span>
+        v2.1 (Active - Approved by Clinical Board)
+      </span>
+    </div>
+    <button class="px-4 py-2 rounded border border-outline text-primary font-data-table text-data-table flex items-center gap-sm hover:bg-surface-container-low transition-colors">
+      <span class="material-symbols-outlined text-[18px]">edit</span>
+      Edit Pathway
+    </button>
+  </header>
+
+  <!-- Three Column Layout -->
+  <div class="flex-1 overflow-hidden p-lg flex gap-lg">
+    <!-- Left Panel: Pathway Configuration -->
+    <aside class="w-[320px] shrink-0 flex flex-col gap-md h-full overflow-y-auto pr-sm">
+      <div class="bg-surface-container-lowest rounded-lg border border-outline-variant p-md flex flex-col gap-md shadow-sm">
+        <h3 class="font-headline-md text-headline-md border-b border-outline-variant pb-sm">Pathway Configuration</h3>
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-caps text-label-caps text-on-surface-variant">Name</label>
+          <div class="font-body-md text-body-md p-sm bg-surface rounded border border-outline-variant">Ulcera Venosa Standard Care</div>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-caps text-label-caps text-on-surface-variant">Target Population</label>
+          <div class="font-body-md text-body-md p-sm bg-surface rounded border border-outline-variant">Patients with suspected or confirmed venous ulcers</div>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-caps text-label-caps text-on-surface-variant">Estimated Duration</label>
+          <div class="font-body-md text-body-md p-sm bg-surface rounded border border-outline-variant flex items-center gap-sm">
+            <span class="material-symbols-outlined text-outline text-[18px]">calendar_today</span>
+            36 weeks
+          </div>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-caps text-label-caps text-on-surface-variant">SLA Policies</label>
+          <div class="font-body-md text-body-md p-sm bg-surface rounded border border-outline-variant">48h for specialist review</div>
+        </div>
+        <div class="flex flex-col gap-xs">
+          <label class="font-label-caps text-label-caps text-on-surface-variant">Alert Thresholds</label>
+          <div class="font-body-md text-body-md p-sm bg-surface rounded border border-outline-variant">High Sensitivity (Default)</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Workspace: Flowchart Diagram -->
+    <section class="flex-1 bg-surface-container-lowest rounded-lg border border-outline-variant p-lg flex flex-col shadow-sm relative overflow-y-auto">
+      <div class="flex items-center justify-between mb-lg shrink-0">
+        <h3 class="font-headline-md text-headline-md">Orchestrator Flow</h3>
+        <div class="flex gap-sm">
+          <button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">zoom_in</span></button>
+          <button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[18px]">zoom_out</span></button>
+        </div>
+      </div>
+
+      <!-- Visual Diagram Area -->
+      <div class="flex flex-col items-center py-md flex-1">
+        <!-- Stage 1 -->
+        <div class="w-64 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm z-10 relative">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]">front_hand</span>
+          </div>
+          <div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 1</div>
+            <div class="font-data-table text-data-table">Triage</div>
+          </div>
+        </div>
+        <!-- Connector -->
+        <div class="w-0.5 h-8 bg-outline-variant shrink-0"></div>
+
+        <!-- Stage 2 -->
+        <div class="w-64 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm z-10 relative">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]">document_scanner</span>
+          </div>
+          <div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 2</div>
+            <div class="font-data-table text-data-table">Valutazione Basale</div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">(WoundViewer)</div>
+          </div>
+        </div>
+        <!-- Connector -->
+        <div class="w-0.5 h-8 bg-outline-variant shrink-0"></div>
+
+        <!-- Stage 3 -->
+        <div class="w-64 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm z-10 relative">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]">science</span>
+          </div>
+          <div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 3</div>
+            <div class="font-data-table text-data-table">Inquadramento Eziologico</div>
+          </div>
+        </div>
+        <!-- Connector -->
+        <div class="w-0.5 h-8 bg-outline-variant shrink-0"></div>
+
+        <!-- Stage 4 -->
+        <div class="w-64 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm z-10 relative">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[18px]">handshake</span>
+          </div>
+          <div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 4</div>
+            <div class="font-data-table text-data-table">Piano Condiviso</div>
+          </div>
+        </div>
+        <!-- Connector -->
+        <div class="w-0.5 h-8 bg-primary shrink-0"></div>
+
+        <!-- Stage 5 (Highlighted) -->
+        <div class="w-72 bg-surface-container-low rounded-lg border-2 border-primary p-md flex items-center gap-md shadow-md z-10 relative transform scale-105">
+          <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0" style="box-shadow: 0 0 0 4px #dce9ff;">
+            <span class="material-symbols-outlined">home_health</span>
+          </div>
+          <div>
+            <div class="font-label-caps text-label-caps text-primary uppercase flex items-center gap-xs">
+              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              Current Phase (Stage 5)
+            </div>
+            <div class="font-headline-md text-headline-md text-on-surface">Monitoraggio Domiciliare</div>
+          </div>
+        </div>
+        <!-- Connector -->
+        <div class="w-0.5 h-8 bg-outline-variant shrink-0"></div>
+
+        <!-- Split layout for 6 & 7 -->
+        <div class="flex items-start gap-xl relative">
+          <!-- Horizontal connector line -->
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[280px] h-0.5 bg-outline-variant z-0"></div>
+          <!-- Left Branch: Stage 6 -->
+          <div class="flex flex-col items-center pt-8 relative z-10">
+            <div class="absolute top-0 w-0.5 h-8 bg-outline-variant"></div>
+            <div class="w-56 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm">
+              <div class="w-8 h-8 rounded bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[18px]">warning</span>
+              </div>
+              <div>
+                <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 6</div>
+                <div class="font-data-table text-data-table">Escalation (Specialist)</div>
+              </div>
+            </div>
+          </div>
+          <!-- Right Branch: Stage 7 -->
+          <div class="flex flex-col items-center pt-8 relative z-10">
+            <div class="absolute top-0 w-0.5 h-8 bg-outline-variant"></div>
+            <div class="w-56 bg-surface rounded-lg border border-outline-variant p-sm flex items-center gap-sm shadow-sm">
+              <div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[18px]">done_all</span>
+              </div>
+              <div>
+                <div class="font-label-caps text-label-caps text-on-surface-variant uppercase">Stage 7</div>
+                <div class="font-data-table text-data-table">Chiusura</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Panel: Active Adaptability Rules -->
+    <aside class="w-[340px] shrink-0 flex flex-col gap-md h-full overflow-y-auto pl-sm">
+      <h3 class="font-headline-md text-headline-md text-on-surface pb-xs border-b border-outline-variant">Active Adaptability Rules</h3>
+      <!-- Rule 1 -->
+      <div class="bg-surface-container-lowest rounded-lg border border-outline-variant border-l-4 border-l-error p-md shadow-sm flex flex-col gap-sm">
+        <div class="flex items-start justify-between">
+          <span class="font-label-caps text-label-caps text-error bg-error-container px-2 py-0.5 rounded text-[10px]">Critical Alert Rule</span>
+          <button class="text-outline hover:text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">more_vert</span></button>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface leading-snug">
+          If area increases <span class="font-semibold">&gt;20% in 14 days</span>, trigger alert and advance re-evaluation.
+        </p>
+        <div class="mt-xs pt-sm border-t border-surface-variant flex items-center gap-xs text-on-surface-variant font-label-caps text-[10px]">
+          <span class="material-symbols-outlined text-[14px]">play_circle</span> Applies to Stage 5
+        </div>
+      </div>
+      <!-- Rule 2 -->
+      <div class="bg-surface-container-lowest rounded-lg border border-outline-variant border-l-4 border-l-tertiary p-md shadow-sm flex flex-col gap-sm">
+        <div class="flex items-start justify-between">
+          <span class="font-label-caps text-label-caps text-tertiary bg-tertiary-fixed px-2 py-0.5 rounded text-[10px]">Clinical Threshold</span>
+          <button class="text-outline hover:text-on-surface-variant"><span class="material-symbols-outlined text-[16px]">more_vert</span></button>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface leading-snug">
+          If pain score <span class="font-semibold">&gt; 7/10</span>, trigger immediate teleconsultation.
+        </p>
+        <div class="mt-xs pt-sm border-t border-surface-variant flex items-center gap-xs text-on-surface-variant font-label-caps text-[10px]">
+          <span class="material-symbols-outlined text-[14px]">all_inclusive</span> Global Rule
+        </div>
+      </div>
+      <button class="mt-sm w-full py-2 rounded border border-dashed border-primary text-primary font-data-table text-data-table flex items-center justify-center gap-sm hover:bg-surface-container-low transition-colors">
+        <span class="material-symbols-outlined text-[16px]">add_circle</span>
+        Add New Rule
+      </button>
+    </aside>
+  </div>
+</main>

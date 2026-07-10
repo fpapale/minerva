@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>3.3.1</version>
+        <relativePath/> <!-- lookup parent from repository -->
+    </parent>
+
+    <groupId>com.olidata.minerva</groupId>
+    <artifactId>minerva-platform</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>minerva-platform</name>
+    <description>Progetto MINERVA - Piattaforma SaaS Federata e Interoperabile</description>
+
+    <modules>
+        <module>minerva-bom</module>
+        <module>minerva-common</module>
+        <module>minerva-tenant-core</module>
+        <module>minerva-guard</module>
+        <module>minerva-connect</module>
+        <module>minerva-identity</module>
+        <module>minerva-atlas</module>
+        <module>minerva-device-gateway</module>
+        <module>minerva-woundvision</module>
+        <module>minerva-pathways</module>
+        <module>minerva-insight</module>
+        <module>minerva-experience</module>
+        <module>minerva-observatory</module>
+        <module>minerva-research</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+        <maven.compiler.source>${java.version}</maven.compiler.source>
+        <maven.compiler.target>${java.version}</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <minerva.version>1.0.0-SNAPSHOT</minerva.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-bom</artifactId>
+                <version>${project.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+</project>

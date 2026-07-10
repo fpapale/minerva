@@ -1,0 +1,240 @@
+<!-- Main Content Canvas -->
+<main class="ml-72 p-margin-desktop bg-background min-h-[calc(100vh-64px)] overflow-y-auto pb-xl">
+  <!-- Page Header -->
+  <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+    <div>
+      <h2 class="font-headline-md text-headline-md font-bold text-primary">Analytics &amp; Clinical Observatory</h2>
+      <p class="text-on-surface-variant font-body-sm mt-1">System-wide operational and clinical performance metrics.</p>
+    </div>
+    <div class="flex flex-wrap items-center gap-3">
+      <div class="flex items-center bg-surface-container-lowest border border-outline-variant rounded-lg px-3 py-1.5 text-body-sm shadow-sm cursor-pointer hover:border-primary transition-colors">
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant mr-2">calendar_today</span>
+        <span>Last 30 Days: Oct 1 - Oct 31, 2023</span>
+        <span class="material-symbols-outlined text-[18px] text-on-surface-variant ml-2">arrow_drop_down</span>
+      </div>
+      <button class="h-[36px] px-4 bg-surface-container-lowest border border-outline text-primary rounded-lg font-body-sm font-medium hover:bg-surface-container transition-colors flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px]">download</span>
+        Export Report
+      </button>
+    </div>
+  </div>
+
+  <!-- Dashboard Grid -->
+  <div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+    <!-- Healing Outcomes Overview -->
+    <div class="xl:col-span-2 space-y-6">
+      <div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden flex flex-col h-full">
+        <div class="px-md py-4 border-b border-outline-variant bg-surface flex justify-between items-center">
+          <h3 class="font-label-caps text-label-caps text-on-surface uppercase flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px] text-primary">healing</span>
+            Healing Outcomes Overview
+          </h3>
+          <button class="text-on-surface-variant hover:text-primary"><span class="material-symbols-outlined text-[18px]">more_vert</span></button>
+        </div>
+        <div class="p-md flex-1 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Chart 1: Bar Chart -->
+          <div class="flex flex-col">
+            <h4 class="font-body-sm font-medium text-on-surface mb-4">Average Healing Time by Ulcer Type</h4>
+            <div class="flex-1 flex items-end gap-6 h-48 relative border-l border-b border-outline-variant pb-2 pl-2">
+              <div class="absolute left-[-24px] bottom-2 top-0 flex flex-col justify-between text-[10px] text-on-surface-variant font-medium">
+                <span>20w</span>
+                <span>15w</span>
+                <span>10w</span>
+                <span>5w</span>
+                <span>0w</span>
+              </div>
+              <div class="absolute left-2 right-0 bottom-2 top-0 flex flex-col justify-between z-0 pointer-events-none">
+                <div class="w-full border-t border-outline-variant/30 border-dashed"></div>
+                <div class="w-full border-t border-outline-variant/30 border-dashed"></div>
+                <div class="w-full border-t border-outline-variant/30 border-dashed"></div>
+                <div class="w-full border-t border-outline-variant/30 border-dashed"></div>
+                <div></div>
+              </div>
+              <div class="relative w-1/3 flex flex-col items-center group z-10">
+                <div class="w-full bg-primary/20 hover:bg-primary/40 border border-primary/30 rounded-t-sm transition-all h-[60%] relative cursor-pointer">
+                  <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap z-20">12 Weeks</div>
+                </div>
+                <span class="text-[11px] font-medium text-on-surface-variant mt-2 text-center">Venous</span>
+              </div>
+              <div class="relative w-1/3 flex flex-col items-center group z-10">
+                <div class="w-full bg-primary hover:bg-primary-fixed-variant rounded-t-sm transition-all h-[80%] relative cursor-pointer shadow-sm">
+                  <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap z-20">16 Weeks</div>
+                </div>
+                <span class="text-[11px] font-medium text-on-surface-variant mt-2 text-center">Diabetic</span>
+              </div>
+              <div class="relative w-1/3 flex flex-col items-center group z-10">
+                <div class="w-full bg-secondary-container hover:bg-secondary-fixed border border-secondary/20 rounded-t-sm transition-all h-[40%] relative cursor-pointer">
+                  <div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap z-20">8 Weeks</div>
+                </div>
+                <span class="text-[11px] font-medium text-on-surface-variant mt-2 text-center">Pressure</span>
+              </div>
+            </div>
+          </div>
+          <!-- Chart 2: Line Chart -->
+          <div class="flex flex-col">
+            <h4 class="font-body-sm font-medium text-on-surface mb-4">Wound Area Reduction Rate</h4>
+            <div class="flex-1 bg-surface-container-lowest rounded border border-outline-variant/50 relative overflow-hidden h-48 flex items-center justify-center">
+              <svg class="w-full h-full p-4" preserveAspectRatio="none" viewBox="0 0 100 50">
+                <path d="M 0 10 Q 25 15, 50 30 T 100 45" fill="none" stroke="#737782" stroke-dasharray="4,2" stroke-width="1.5"></path>
+                <path d="M 0 10 Q 20 20, 45 25 T 90 40 L 100 42" fill="none" stroke="#002e63" stroke-linecap="round" stroke-width="2.5"></path>
+                <circle cx="0" cy="10" fill="#002e63" r="1.5"></circle>
+                <circle cx="45" cy="25" fill="#002e63" r="1.5"></circle>
+                <circle cx="90" cy="40" fill="#002e63" r="1.5"></circle>
+              </svg>
+              <div class="absolute top-2 right-2 flex flex-col gap-1 bg-surface/80 p-1.5 rounded backdrop-blur-sm border border-outline-variant/30">
+                <div class="flex items-center gap-1">
+                  <div class="w-2 h-0.5 bg-primary"></div>
+                  <span class="text-[9px] text-on-surface-variant">Actual</span>
+                </div>
+                <div class="flex items-center gap-1">
+                  <div class="w-2 h-0.5 border-t border-outline border-dashed"></div>
+                  <span class="text-[9px] text-on-surface-variant">Predicted</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Model Performance & Drift -->
+    <div class="xl:col-span-1">
+      <div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden h-full">
+        <div class="px-md py-4 border-b border-outline-variant bg-surface flex justify-between items-center">
+          <h3 class="font-label-caps text-label-caps text-on-surface uppercase flex items-center gap-2">
+            <span class="material-symbols-outlined text-[18px] text-primary">psychology</span>
+            Model Performance
+          </h3>
+        </div>
+        <div class="p-md space-y-4">
+          <p class="font-body-sm text-on-surface-variant mb-2">Current metrics for ML segmentation models in production.</p>
+          <div class="p-3 border border-outline-variant rounded-lg bg-surface-container-lowest flex justify-between items-center hover:border-primary/50 transition-colors cursor-default group">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[16px]">troubleshoot</span>
+              </div>
+              <div>
+                <div class="font-body-sm font-medium text-on-surface">Dice Coefficient</div>
+                <div class="text-[10px] text-on-surface-variant">Segmentation Accuracy</div>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="font-headline-md font-bold text-on-surface">0.92</div>
+              <div class="text-[10px] text-secondary flex items-center justify-end gap-0.5">
+                <span class="material-symbols-outlined text-[10px]">arrow_upward</span> 0.01
+              </div>
+            </div>
+          </div>
+          <div class="p-3 border border-outline-variant rounded-lg bg-surface-container-lowest flex justify-between items-center hover:border-primary/50 transition-colors cursor-default">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-secondary-container/20 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined text-[16px]">model_training</span>
+              </div>
+              <div>
+                <div class="font-body-sm font-medium text-on-surface">Model Drift</div>
+                <div class="text-[10px] text-on-surface-variant">Last 7 days</div>
+              </div>
+            </div>
+            <div class="text-right flex items-center gap-2">
+              <div class="px-2 py-0.5 bg-secondary-container/30 text-secondary rounded font-label-caps text-[10px]">STABLE</div>
+              <div class="font-body-sm font-medium text-on-surface">None</div>
+            </div>
+          </div>
+          <div class="p-3 border border-outline-variant rounded-lg bg-surface-container-lowest flex justify-between items-center hover:border-primary/50 transition-colors cursor-default">
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[16px]">camera_enhance</span>
+              </div>
+              <div>
+                <div class="font-body-sm font-medium text-on-surface">Image Quality Gate</div>
+                <div class="text-[10px] text-on-surface-variant">Auto-accept rate</div>
+              </div>
+            </div>
+            <div class="text-right w-24">
+              <div class="font-body-sm font-bold text-on-surface text-right mb-1">94.5%</div>
+              <div class="w-full bg-surface-variant rounded-full h-1.5 overflow-hidden">
+                <div class="bg-primary h-full rounded-full" style="width: 94.5%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Operational KPIs & SLA Table -->
+  <div class="mt-6 bg-surface-container-lowest rounded-xl border border-outline-variant shadow-sm overflow-hidden">
+    <div class="px-md py-4 border-b border-outline-variant bg-surface flex justify-between items-center">
+      <h3 class="font-label-caps text-label-caps text-on-surface uppercase flex items-center gap-2">
+        <span class="material-symbols-outlined text-[18px] text-primary">domain</span>
+        Operational KPIs &amp; SLA
+      </h3>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-surface-bright border-b border-outline-variant">
+            <th class="font-label-caps text-label-caps text-on-surface-variant px-md py-3 font-semibold">Department / Node</th>
+            <th class="font-label-caps text-label-caps text-on-surface-variant px-md py-3 font-semibold text-right">Avg Time to Specialist Review</th>
+            <th class="font-label-caps text-label-caps text-on-surface-variant px-md py-3 font-semibold text-right">Active Wound Episodes</th>
+            <th class="font-label-caps text-label-caps text-on-surface-variant px-md py-3 font-semibold text-right">SLA Violation Rate</th>
+            <th class="font-label-caps text-label-caps text-on-surface-variant px-md py-3 font-semibold text-right">Patient Satisfaction (PREM)</th>
+          </tr>
+        </thead>
+        <tbody class="font-data-table text-data-table text-on-surface divide-y divide-outline-variant/30">
+          <tr class="hover:bg-surface-container-low transition-colors group">
+            <td class="px-md py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded bg-primary/10 flex items-center justify-center text-primary font-bold text-[11px]">DH</div>
+              <div>
+                <div class="font-medium">Dermatology Hub</div>
+                <div class="text-[10px] text-on-surface-variant font-normal">Central Node</div>
+              </div>
+            </td>
+            <td class="px-md py-3 text-right">2.5 hours</td>
+            <td class="px-md py-3 text-right">45</td>
+            <td class="px-md py-3 text-right">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> 1.2%
+              </span>
+            </td>
+            <td class="px-md py-3 text-right">94%</td>
+          </tr>
+          <tr class="bg-[#F1F5F9] hover:bg-surface-container-low transition-colors group">
+            <td class="px-md py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded bg-surface-variant flex items-center justify-center text-on-surface-variant font-bold text-[11px]">AT</div>
+              <div>
+                <div class="font-medium">ADI Team Sassari</div>
+                <div class="text-[10px] text-on-surface-variant font-normal">Home Care</div>
+              </div>
+            </td>
+            <td class="px-md py-3 text-right text-on-tertiary-container font-medium">22.4 hours</td>
+            <td class="px-md py-3 text-right">68</td>
+            <td class="px-md py-3 text-right">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#f8a00f]/10 text-on-tertiary-container text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#f8a00f]"></span> 4.8%
+              </span>
+            </td>
+            <td class="px-md py-3 text-right">91%</td>
+          </tr>
+          <tr class="hover:bg-surface-container-low transition-colors group">
+            <td class="px-md py-3 flex items-center gap-3">
+              <div class="w-8 h-8 rounded bg-surface-variant flex items-center justify-center text-on-surface-variant font-bold text-[11px]">RA</div>
+              <div>
+                <div class="font-medium">RSA Alghero</div>
+                <div class="text-[10px] text-on-surface-variant font-normal">Residential</div>
+              </div>
+            </td>
+            <td class="px-md py-3 text-right">14.1 hours</td>
+            <td class="px-md py-3 text-right">29</td>
+            <td class="px-md py-3 text-right">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#f8a00f]/10 text-on-tertiary-container text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#f8a00f]"></span> 3.1%
+              </span>
+            </td>
+            <td class="px-md py-3 text-right">89%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>

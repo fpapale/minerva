@@ -1,0 +1,252 @@
+<!-- Main Content Canvas -->
+<main class="ml-72 pt-md px-lg pb-xl h-[calc(100vh-64px)] overflow-y-auto bg-surface-bright">
+  <!-- Header -->
+  <div class="flex justify-between items-end mb-lg">
+    <div>
+      <h1 class="font-display-lg text-display-lg text-on-surface">Clinical Overview</h1>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1">
+        Current Active Tenant: <strong class="text-primary">{{ activeTenant }}</strong>
+      </p>
+    </div>
+    <div class="flex gap-sm">
+      <button class="h-9 px-4 rounded border border-outline-variant text-on-surface font-data-table text-data-table hover:bg-surface-container flex items-center gap-xs transition-colors">
+        <span class="material-symbols-outlined text-[18px]">download</span> Export Report
+      </button>
+    </div>
+  </div>
+
+  <!-- Key Stats Row -->
+  <div class="grid grid-cols-4 gap-gutter mb-lg">
+    <!-- Stat Card 1 -->
+    <div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col justify-between">
+      <div class="flex justify-between items-start mb-sm">
+        <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Active Wound Episodes</span>
+        <div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary-container">
+          <span class="material-symbols-outlined text-[18px]">personal_injury</span>
+        </div>
+      </div>
+      <div class="flex items-baseline gap-sm">
+        <span class="font-display-lg text-display-lg text-on-surface">142</span>
+        <span class="text-[12px] font-medium text-secondary-container flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 4%</span>
+      </div>
+    </div>
+
+    <!-- Stat Card 2 -->
+    <div class="bg-surface-container-lowest rounded-xl p-md border-2 border-error-container shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col justify-between relative overflow-hidden group">
+      <div class="absolute inset-0 bg-error/5 group-hover:bg-error/10 transition-colors"></div>
+      <div class="flex justify-between items-start mb-sm relative z-10">
+        <span class="font-label-caps text-label-caps text-error uppercase tracking-wider font-bold">Pending Clinical Alerts</span>
+        <div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center text-error">
+          <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+        </div>
+      </div>
+      <div class="flex items-baseline gap-sm relative z-10">
+        <span class="font-display-lg text-display-lg text-error">12</span>
+        <span class="text-[12px] font-medium text-error flex items-center"><span class="material-symbols-outlined text-[14px]">arrow_upward</span> 2</span>
+      </div>
+    </div>
+
+    <!-- Stat Card 3 -->
+    <div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col justify-between">
+      <div class="flex justify-between items-start mb-sm">
+        <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Teleconsultations in SLA</span>
+        <div class="w-8 h-8 rounded-full bg-primary-container/10 flex items-center justify-center text-primary-container">
+          <span class="material-symbols-outlined text-[18px]">video_camera_front</span>
+        </div>
+      </div>
+      <div class="flex items-baseline gap-sm">
+        <span class="font-display-lg text-display-lg text-on-surface">8</span>
+      </div>
+    </div>
+
+    <!-- Stat Card 4 -->
+    <div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col justify-between">
+      <div class="flex justify-between items-start mb-sm">
+        <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">Devices Connected</span>
+        <div class="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+          <span class="material-symbols-outlined text-[18px]">router</span>
+        </div>
+      </div>
+      <div class="flex items-baseline gap-sm">
+        <span class="font-display-lg text-display-lg text-on-surface">15</span>
+        <span class="text-[12px] font-medium text-on-surface-variant">/ 16 Total</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Middle Section -->
+  <div class="grid grid-cols-3 gap-gutter mb-lg">
+    <!-- Critical Patient Alerts -->
+    <div class="col-span-2 bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden">
+      <div class="px-md py-sm border-b border-outline-variant bg-surface-container/30 flex justify-between items-center">
+        <h2 class="font-headline-md text-headline-md text-on-surface flex items-center gap-sm">
+          <span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">error</span>
+          Critical Patient Alerts
+        </h2>
+        <button class="text-primary font-data-table text-data-table hover:underline">View All</button>
+      </div>
+      <div class="p-0 flex-1 flex flex-col">
+        <!-- Alert Item 1 -->
+        <div class="px-md py-sm border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors flex items-center justify-between group">
+          <div class="flex items-start gap-md">
+            <div class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-error mt-1">
+              <span class="font-data-table text-data-table font-bold">MR</span>
+            </div>
+            <div>
+              <div class="font-data-table text-data-table text-on-surface font-semibold flex items-center gap-xs">
+                Mario Rossi <span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+              </div>
+              <div class="font-body-sm text-body-sm text-on-surface-variant">Diabetic Foot</div>
+              <div class="font-body-sm text-body-sm text-error mt-0.5 flex items-center gap-xs">
+                <span class="material-symbols-outlined text-[14px]">coronavirus</span> Suspected Infection
+              </div>
+            </div>
+          </div>
+          <button class="h-8 px-4 rounded bg-primary-container text-on-primary font-data-table text-data-table hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100 shadow-[0_2px_4px_-1px_rgba(0,68,140,0.2)]">Review</button>
+        </div>
+
+        <!-- Alert Item 2 -->
+        <div class="px-md py-sm hover:bg-surface-container-low transition-colors flex items-center justify-between group">
+          <div class="flex items-start gap-md">
+            <div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim/30 flex items-center justify-center text-tertiary mt-1">
+              <span class="font-data-table text-data-table font-bold">GB</span>
+            </div>
+            <div>
+              <div class="font-data-table text-data-table text-on-surface font-semibold flex items-center gap-xs">
+                Giuseppe Bianchi <span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed-dim"></span>
+              </div>
+              <div class="font-body-sm text-body-sm text-on-surface-variant">Venous Ulcer</div>
+              <div class="font-body-sm text-body-sm text-tertiary-container mt-0.5 flex items-center gap-xs">
+                <span class="material-symbols-outlined text-[14px]">timeline</span> No area reduction in 14 days
+              </div>
+            </div>
+          </div>
+          <button class="h-8 px-4 rounded bg-primary-container text-on-primary font-data-table text-data-table hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100 shadow-[0_2px_4px_-1px_rgba(0,68,140,0.2)]">Review</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Device Gateway Status -->
+    <div class="col-span-1 bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] flex flex-col overflow-hidden relative">
+      <div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: radial-gradient(circle at 100% 0%, #00448c 0%, transparent 50%);"></div>
+      <div class="px-md py-sm border-b border-outline-variant bg-surface-container/30 flex justify-between items-center z-10 relative">
+        <h2 class="font-headline-md text-headline-md text-on-surface">Device Gateway</h2>
+        <span class="material-symbols-outlined text-outline">wifi_tethering</span>
+      </div>
+      <div class="p-md flex-1 flex flex-col justify-center z-10 relative">
+        <div class="flex items-center justify-between p-sm border border-outline-variant rounded-lg bg-surface mb-sm">
+          <div class="flex items-center gap-sm">
+            <div class="w-8 h-8 rounded bg-surface-variant flex items-center justify-center text-primary-container">
+              <span class="material-symbols-outlined text-[20px]">camera</span>
+            </div>
+            <div>
+              <div class="font-data-table text-data-table text-on-surface font-medium">WoundViewer</div>
+              <div class="font-label-caps text-label-caps text-on-surface-variant">Omnidermal</div>
+            </div>
+          </div>
+          <div class="flex flex-col items-end">
+            <div class="flex items-center gap-xs font-data-table text-data-table text-secondary-container">
+              <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span> Synced
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">Just now</div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between p-sm border border-outline-variant rounded-lg bg-surface">
+          <div class="flex items-center gap-sm">
+            <div class="w-8 h-8 rounded bg-surface-variant flex items-center justify-center text-primary-container">
+              <span class="material-symbols-outlined text-[20px]">sensors</span>
+            </div>
+            <div>
+              <div class="font-data-table text-data-table text-on-surface font-medium">BioSensor Hub</div>
+              <div class="font-label-caps text-label-caps text-on-surface-variant">Minerva Net</div>
+            </div>
+          </div>
+          <div class="flex flex-col items-end">
+            <div class="flex items-center gap-xs font-data-table text-data-table text-secondary-container">
+              <span class="w-2 h-2 rounded-full bg-secondary-container"></span> Synced
+            </div>
+            <div class="font-body-sm text-body-sm text-on-surface-variant text-[11px]">2m ago</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Active Worklist Table -->
+  <div class="bg-surface-container-lowest rounded-xl border border-outline-variant shadow-[0_1px_2px_rgba(0,0,0,0.05)] overflow-hidden">
+    <div class="px-md py-sm border-b border-outline-variant bg-surface-container/30 flex justify-between items-center">
+      <h2 class="font-headline-md text-headline-md text-on-surface">Active Worklist</h2>
+      <div class="flex gap-sm">
+        <div class="relative">
+          <span class="material-symbols-outlined absolute left-2 top-1/2 -translate-y-1/2 text-outline text-[16px]">filter_list</span>
+          <select class="h-8 pl-8 pr-8 bg-surface border border-outline-variant rounded text-body-sm focus:ring-1 focus:ring-primary-container appearance-none">
+            <option>All Tasks</option>
+            <option>Urgent</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-outline-variant bg-surface-bright">
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold">Patient Name</th>
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold">Ulcer Type</th>
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold">Active Task</th>
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold">Days in State</th>
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold">SLA Status</th>
+            <th class="py-2 px-md font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider font-semibold text-right">Actions</th>
+          </tr>
+        </thead>
+        <tbody class="font-data-table text-data-table text-on-surface divide-y divide-outline-variant/30">
+          <!-- Row 1 -->
+          <tr class="hover:bg-surface-container-low transition-colors bg-[#F1F5F9]/30">
+            <td class="py-3 px-md font-semibold">Mario Rossi</td>
+            <td class="py-3 px-md text-on-surface-variant">Diabetic Foot</td>
+            <td class="py-3 px-md">Baseline assessment</td>
+            <td class="py-3 px-md">1 Day</td>
+            <td class="py-3 px-md">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary-container font-medium text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span> Within SLA
+              </span>
+            </td>
+            <td class="py-3 px-md text-right">
+              <button class="h-7 px-3 rounded border border-outline-variant text-primary-container hover:bg-surface-container transition-colors text-[12px] font-medium">Open</button>
+            </td>
+          </tr>
+          <!-- Row 2 -->
+          <tr class="hover:bg-surface-container-low transition-colors bg-white">
+            <td class="py-3 px-md font-semibold">Giuseppe Bianchi</td>
+            <td class="py-3 px-md text-on-surface-variant">Venous Ulcer</td>
+            <td class="py-3 px-md">Guided photography</td>
+            <td class="py-3 px-md text-error font-medium">5 Days</td>
+            <td class="py-3 px-md">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container/50 text-error font-medium text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-error"></span> Escalation
+              </span>
+            </td>
+            <td class="py-3 px-md text-right">
+              <button class="h-7 px-3 rounded border border-error-container text-error bg-error-container/10 hover:bg-error-container/30 transition-colors text-[12px] font-medium">Review</button>
+            </td>
+          </tr>
+          <!-- Row 3 -->
+          <tr class="hover:bg-surface-container-low transition-colors bg-[#F1F5F9]/30">
+            <td class="py-3 px-md font-semibold">Anna Verga</td>
+            <td class="py-3 px-md text-on-surface-variant">Pressure Ulcer</td>
+            <td class="py-3 px-md">Wound measurement</td>
+            <td class="py-3 px-md">2 Days</td>
+            <td class="py-3 px-md">
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary-container font-medium text-[11px]">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span> Within SLA
+              </span>
+            </td>
+            <td class="py-3 px-md text-right">
+              <button class="h-7 px-3 rounded border border-outline-variant text-primary-container hover:bg-surface-container transition-colors text-[12px] font-medium">Open</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>

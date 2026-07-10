@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.olidata.minerva</groupId>
+    <artifactId>minerva-bom</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>minerva-bom</name>
+    <description>MINERVA - Bill of Materials (BOM)</description>
+
+    <properties>
+        <hapi-fhir.version>6.8.0</hapi-fhir.version>
+        <camunda.version>7.20.0</camunda.version>
+        <lombok.version>1.18.30</lombok.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- Sottomoduli del Progetto -->
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-common</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-tenant-core</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-guard</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-connect</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-identity</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-atlas</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-device-gateway</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-woundvision</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-pathways</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-insight</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-observatory</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.olidata.minerva</groupId>
+                <artifactId>minerva-research</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <!-- Librerie Cliniche (HAPI FHIR) -->
+            <dependency>
+                <groupId>ca.uhn.hapi.fhir</groupId>
+                <artifactId>hapi-fhir-base</artifactId>
+                <version>${hapi-fhir.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>ca.uhn.hapi.fhir</groupId>
+                <artifactId>hapi-fhir-structures-r4</artifactId>
+                <version>${hapi-fhir.version}</version>
+            </dependency>
+
+            <!-- Camunda Workflow Engine -->
+            <dependency>
+                <groupId>org.camunda.bpm.springboot</groupId>
+                <artifactId>camunda-bpm-spring-boot-starter</artifactId>
+                <version>${camunda.version}</version>
+            </dependency>
+
+            <!-- Lombok per eliminare codice boilerplate -->
+            <dependency>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>${lombok.version}</version>
+                <scope>provided</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+</project>
